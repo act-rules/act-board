@@ -114,10 +114,7 @@
     "status": "Blocked by issue",
     "reviewPrUrl": null,
     "reportBucket": "notReady",
-    "implementations": [
-      "Total Validator",
-      "Total Validator (+Browser)"
-    ],
+    "implementations": [],
     "issues": [
       {
         "number": 2391,
@@ -146,11 +143,11 @@
     ],
     "changes": [],
     "approvalIsoDate": null,
-    "lastUpdatedIsoDate": "2026-01-19",
+    "lastUpdatedIsoDate": "2026-12-03",
     "ruleCommitCount": 0,
     "definitionCommitCount": 0,
     "lastApprovedSummary": "-",
-    "lastUpdatedSummary": "2026-01-19",
+    "lastUpdatedSummary": "2026-12-03",
     "commitsBehindSummary": "-",
     "blockersCount": 1
   },
