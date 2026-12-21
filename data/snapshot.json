@@ -114,7 +114,9 @@
     "status": "Blocked by issue",
     "reviewPrUrl": null,
     "reportBucket": "notReady",
-    "implementations": [],
+    "implementations": [
+      "SortSite"
+    ],
     "issues": [
       {
         "number": 2391,
@@ -6096,22 +6098,15 @@
         "dateIso": "2023-10-13T15:58:10+02:00",
         "touchedRule": true,
         "touchedDefinitionKeys": []
-      },
-      {
-        "hash": "a97a8bd02a555c5a7af93ce3d96773f20b61224a",
-        "subject": "Move secondary requirement texts out of the background (#2060)",
-        "dateIso": "2023-08-30T11:35:36+02:00",
-        "touchedRule": true,
-        "touchedDefinitionKeys": []
       }
     ],
     "approvalIsoDate": "2023-08-30",
     "lastUpdatedIsoDate": "2026-04-16",
-    "ruleCommitCount": 11,
+    "ruleCommitCount": 10,
     "definitionCommitCount": 4,
     "lastApprovedSummary": "2023-08-30",
     "lastUpdatedSummary": "2026-04-16",
-    "commitsBehindSummary": "15",
+    "commitsBehindSummary": "14",
     "blockersCount": 1
   },
   {
@@ -6723,29 +6718,15 @@
           "semantic-role",
           "visible"
         ]
-      },
-      {
-        "hash": "6239921ae7c376da619f7a581bffd1a263158d6b",
-        "subject": "fix test on secondary requirements (#2102)",
-        "dateIso": "2023-08-30T13:24:45+02:00",
-        "touchedRule": true,
-        "touchedDefinitionKeys": []
-      },
-      {
-        "hash": "a97a8bd02a555c5a7af93ce3d96773f20b61224a",
-        "subject": "Move secondary requirement texts out of the background (#2060)",
-        "dateIso": "2023-08-30T11:35:36+02:00",
-        "touchedRule": true,
-        "touchedDefinitionKeys": []
       }
     ],
     "approvalIsoDate": "2023-08-30",
     "lastUpdatedIsoDate": "2026-04-16",
-    "ruleCommitCount": 10,
+    "ruleCommitCount": 8,
     "definitionCommitCount": 8,
     "lastApprovedSummary": "2023-08-30",
     "lastUpdatedSummary": "2026-04-16",
-    "commitsBehindSummary": "18",
+    "commitsBehindSummary": "16",
     "blockersCount": 0
   },
   {
@@ -6920,22 +6901,15 @@
           "semantic-role",
           "visible"
         ]
-      },
-      {
-        "hash": "a97a8bd02a555c5a7af93ce3d96773f20b61224a",
-        "subject": "Move secondary requirement texts out of the background (#2060)",
-        "dateIso": "2023-08-30T11:35:36+02:00",
-        "touchedRule": true,
-        "touchedDefinitionKeys": []
       }
     ],
     "approvalIsoDate": "2023-08-30",
     "lastUpdatedIsoDate": "2026-04-16",
-    "ruleCommitCount": 8,
+    "ruleCommitCount": 7,
     "definitionCommitCount": 8,
     "lastApprovedSummary": "2023-08-30",
     "lastUpdatedSummary": "2026-04-16",
-    "commitsBehindSummary": "16",
+    "commitsBehindSummary": "15",
     "blockersCount": 0
   },
   {
